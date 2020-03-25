@@ -1,4 +1,25 @@
 ## Welcome to the qBoSlider!
 
-Hi everyone who open this page. I'm very glad to see you here.
-Now I need more time to start this page, but I'll write it soon.
+qBoSlider allows you to manage multilanguage slider anywhere in your store such as homepage, product details, catalog pages(category, manufacturer and vendor pages), contact us or any other page, which has a widget zone.
+
+Needed widget zone you have to put on plugin configuration page.
+
+### Features:
+* Unlimited slides quantity.
+* Multilanguage slide content.
+* HTML content supported.
+* Fast content loading via cache.
+* Multilanguage slide images. You can select slide background image for each store language.
+* Simple configuration and customization.
+* Responsive design support.
+* ACL support. You can select which customer roles will see the slide.
+* Multistore support. You can display slides only in needed stores.
+* Slide activity time support. You can set date from which slide will be visible and when it become invisible again.
+
+### Installation:
+* Download plugin archive.
+* Go to admin area > configuration > local plugins.
+* Upload the plugin archive using the "Upload plugin or theme" plugin.
+Scroll down through the list of plugins to find the newly installed plugin. And click on the "Install" button to install the plugin.
+* Find plugin in list or at admin area > configuration > widgets and mark plugin as active.
+Congratulations! You're installed qBoSlider. By default slider displays three slides on site homepage.
