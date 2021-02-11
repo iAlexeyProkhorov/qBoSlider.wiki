@@ -2,7 +2,7 @@
 
 qBoSlider allows you to manage multilanguage slider anywhere in your store such as homepage, product details, catalog pages(category, manufacturer and vendor pages), contact us or any other page, which has a widget zone.
 
-Needed widget zone you have to put on plugin configuration page.
+You change slider widget zone on plugin configuration page.
 
 ### Features:
 * Unlimited slides quantity.
