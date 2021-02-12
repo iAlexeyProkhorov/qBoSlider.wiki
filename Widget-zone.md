@@ -1,4 +1,7 @@
-**Widget zone** represents a place for slider displaying. Almost each nopCommerce page contains one or more widget zones. Usually it's page top and page bottom. For example, after installation plugin has one automatically created widget zone **home_page_top**. If you open it from slider menu, you'll see widget zone properties:
+### Information
+nopCommerce **Widget zone** represents a place for some extra functions displaying. Almost each nopCommerce page contains one or more widget zones. Usually it's page top and page bottom. For example, after installation plugin has one automatically created widget zone **home_page_top**. 
+
+### Properties
 * **Name**. Widget zone user friendly name. This field use only for admins and make widget zone search process bit simple;
 * **SystemName**. Widget zone system name. Here admin should put widget zone system name. The field value determines slider position in nopCommerce site. For example: widget zone with system name **home_page_top** located on site home page top, slider for widget zone with system name home_page_bottom located at home page bottom side;
 * **Arrow navigation**. Configure slider arrow navigation displaying type.
