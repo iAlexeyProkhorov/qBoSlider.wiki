@@ -14,4 +14,8 @@ nopCommerce **Widget zone** represents a place for some extra functions displayi
 * * **Always** - display slider bullet navigation always;
 * **Auto Play**. With this flag slider will change slides automatically;
 * * **Autoplay interval**. Automatical slide change interval;
+* **Max width**. Slider maximum width;
+* **Min width**. Slider minimum width;
+* **Slide duration**. How much time slide need for change (in milliseconds);
+* **Min drag offset**. Minimum mouse drag distance for slide change (in pixels);
 
