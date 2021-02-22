@@ -13,8 +13,8 @@ Each slider can contains any slides quantity and linked to unique widget zone.
 * Multilanguage slide images. You can select slide background image for each store language.
 * Simple configuration and customization.
 * Responsive design support.
-* ACL support. You can select which customer roles will see the slide.
-* Multistore support. You can display slides only in needed stores.
+* ACL support. You can select which customer roles will see the slide or widget zone.
+* Multistore support. You can display slides or widget zones only in needed stores.
 * Slide activity time support. You can set date from which slide will be visible and when it become invisible again.
 
 ### Installation:
