@@ -1,10 +1,11 @@
 ## Welcome to the qBoSlider!
 
-qBoSlider allows you to manage multilanguage slider anywhere in your store such as homepage, product details, catalog pages(category, manufacturer and vendor pages), contact us or any other page, which has a widget zone.
+qBoSlider is absolutely free multiwidget zone slider for nopCommerce. Plugin allows you to manage multilanguage sliders anywhere in your store such as homepage, product details, catalog pages(category, manufacturer and vendor pages), contact us or any other page, which has a widget zone.
 
-You change slider widget zone on plugin configuration page.
+Each slider can contains any slides quantity and linked to unique widget zone.
 
 ### Features:
+* Unlimited widget zones quantity support. You can create slider for each widget zone in your store;
 * Unlimited slides quantity.
 * Multilanguage slide content.
 * HTML content supported.
@@ -17,6 +18,8 @@ You change slider widget zone on plugin configuration page.
 * Slide activity time support. You can set date from which slide will be visible and when it become invisible again.
 
 ### Installation:
+### **IMPORTANT!!!** 
+**Multiwidget zone version aren't compatible with old plugin versions. Uninstall older plugin before install multiwidget zone version.**
 * Download plugin archive.
 * Go to admin area > configuration > local plugins.
 * Upload the plugin archive using the "Upload plugin or theme" plugin.
