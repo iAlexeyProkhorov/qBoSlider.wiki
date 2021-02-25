@@ -3,9 +3,9 @@ Usually slide it's picture with some short text, which allow to make fast and ef
 
 ## Properties
 Each slide has next properties:
-* **Picture**. The slide background picture;
-* **Description**. Slide HTML content;
-* **Hyperlink**. User will be redirected by hyperlink URL after mouse click;
+* **Picture**. The slide background picture. Property support localized values;
+* **Description**. Slide HTML content. Property support localized values;
+* **Hyperlink**. User will be redirected by hyperlink URL after mouse click. Property support localized values;
 * **Start date**. Slide displaying start date;
 * **End date**. Slide displaying end date;
 * **Published**. Slide displaying flag. Slide is visible when marker is checked;
