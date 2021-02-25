@@ -1,1 +1,0 @@
-Multiwidget zone version aren't compatible with old plugin versions. Uninstall older plugin before install multiwidget zone version.
