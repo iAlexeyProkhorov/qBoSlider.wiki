@@ -13,9 +13,11 @@ nopCommerce **Widget zone** represents a place for some extra functions displayi
 * * **On mose hover** - display slider bullet navigation when mouse pointer move across slider sheet;
 * * **Always** - display slider bullet navigation always;
 * **Auto Play**. With this flag slider will change slides automatically;
-* * **Autoplay interval**. Automatical slide change interval;
+* * **Autoplay interval**. Automatical slide change interval (in milliseconds);
 * **Max width**. Slider maximum width;
 * **Min width**. Slider minimum width;
 * **Slide duration**. How much time slide need for change (in milliseconds);
 * **Min drag offset**. Minimum mouse drag distance for slide change (in pixels);
+* **Slide spacing**. Distance between slider slides (in pixels);
+* **Published**. Slider publish marker. Widget zone slider published when marker is true;
 
