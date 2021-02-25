@@ -27,6 +27,6 @@ After installation plugin has one automatically created widget zone **home_page_
 Each public side visible widget zone has one or more [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide). [Slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) collection displays on edit widget zone page. You can add to widget zone so much [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) as you want.
 
 ## Mappings
-Widget zone displaying can be limited for some stores and customer roles.
+Widget zone visibility can be limited for some stores and customer roles.
 * **Limited to customer roles**. List of customer roles which can see widget zone slider. Don't forget to switch on ACL limitations in your site settings;
-* **Limited to stores**. List of stores where widget zone slider will be displays. Don't forget switch on store limitations in your site settings;
+* **Limited to stores**. List of stores where widget zone slider will be visible. Don't forget switch on store limitations in your site settings;
