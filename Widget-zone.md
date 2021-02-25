@@ -24,7 +24,7 @@ After installation plugin has one automatically created widget zone **home_page_
 * **Published**. Slider publish marker. Widget zone slider published when marker is true;
 
 ## Slides
-Each published widget zone has one or more slides. Slide collection displays on edit widget zone page. You can add to widget zone so much slides as you want.
+Each public side visible widget zone has one or more [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide). [Slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)collection displays on edit widget zone page. You can add to widget zone so much [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)as you want.
 
 ## Mappings
 Widget zone displaying can be limited for some stores and customer roles.
