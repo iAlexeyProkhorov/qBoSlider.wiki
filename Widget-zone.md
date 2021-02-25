@@ -1,5 +1,7 @@
 ### Information
-nopCommerce **Widget zone** represents a place for some extra functions displaying. Almost each nopCommerce page contains one or more widget zones. Usually it's page top and page bottom. For example, after installation plugin has one automatically created widget zone **home_page_top**. 
+nopCommerce **Widget zone** represents a place for some extra functions displaying. Almost each nopCommerce page contains one or more widget zones. Usually it's page top (example: _home_page_top_) and page bottom (example: _home_page_bottom_). 
+
+After installation plugin has one automatically created widget zone **home_page_top**. 
 
 ### Properties
 * **Name**. Widget zone user friendly name. This field use only for admins and make widget zone search process bit simple;
