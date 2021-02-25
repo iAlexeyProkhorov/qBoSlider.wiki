@@ -5,7 +5,7 @@ After installation plugin has one automatically created widget zone **home_page_
 
 ## Properties
 * **Name**. Widget zone user friendly name. This field use only for admins and make widget zone search process bit simple;
-* **SystemName**. Widget zone system name. Here admin should put widget zone system name. The field value determines slider position in nopCommerce site. For example: widget zone with system name **home_page_top** located on site home page top, slider for widget zone with system name home_page_bottom located at home page bottom side;
+* **SystemName**. Widget zone system name. Here admin should put widget zone system name. The field value determines slider position in nopCommerce site. For example: widget zone with system name **home_page_top** located on site home page top, slider for widget zone with system name home_page_bottom located at home page bottom side. Important! This property has autocomplete list with all standard nopCommerce widget zone names. You willn't see any other widget zone names in this list. _If you create your special widget zone you need to put it name manually_;
 * **Arrow navigation**. Configure slider arrow navigation displaying type.
 * * **None** - don't display slider arrow navigation;
 * * **On mose hover** - display slider arrow navigation when mouse pointer move across slider sheet;
