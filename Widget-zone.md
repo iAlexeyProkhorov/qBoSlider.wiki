@@ -24,4 +24,9 @@ After installation plugin has one automatically created widget zone **home_page_
 * **Published**. Slider publish marker. Widget zone slider published when marker is true;
 
 ## Slides
-Each published widget zone has one or more slides. Slide collection displays on edit widget zone page.
+Each published widget zone has one or more slides. Slide collection displays on edit widget zone page. You can add to widget zone so much slides as you want.
+
+## Mappings
+Widget zone displaying can be limited for some stores and customer roles.
+* **Limited to customer roles**. List of customer roles which can see widget zone slider. Don't forget to switch on ACL limitations in your site settings;
+* **Limited to stores**. List of stores where widget zone slider will be displays. Don't forget switch on store limitations in your site settings;
