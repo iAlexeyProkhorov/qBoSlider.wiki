@@ -5,7 +5,11 @@ As you can see we change slider configuration page. At now slider configuration 
 
 ## Menu
 The plugin menu contains three points:
-* **Widget zones**
-* **Slides**
-* **Configuration**
+* **Widget zones**. Here you can create new or update already existing sliders in your store. Each slider is linked to one special widget zone. By default plugin has one slider on home page;
+* **Slides**. Here you can create or update slides for your store. Each slide can be linked to any sliders any times. 
+* **Configuration**. Here you can configure plugin.
+
+## Widget zone
+
+## Slide
 
