@@ -29,7 +29,7 @@ As we know, the widget zone represents a slider. Each [slider has some common pr
 * Put other widget zone properties and push button '_Save and continue edit_';
 * Great! Now you're create a new slider for widget zone🎉👍;
 * Now add our new slides, which we add previously, to our widget zone slides collection;
-* Param-pam-pam-pam 🎉😁.  You're awesome! Now you've new slider with your own slides.
+* Param-pam-pam-pam 🎉😁.  You're awesome! Now you've new slider with your own slides. Clear nopCommerce cache and go to page where widget zone is local
 
 ## Few additional moments:
 * qBoSlider supports so much widget zones and slides as you can create;
