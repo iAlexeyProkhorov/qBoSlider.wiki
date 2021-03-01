@@ -9,7 +9,30 @@ The plugin menu contains three points:
 * **Slides**. Here you can create or update slides for your store. Each slide can be linked to any sliders any times. 
 * **Configuration**. Here you can configure plugin.
 
-## Widget zone
-
 ## Slide
+First of all we need to create some slides for our store, before publish them in slider. We can do this by next way:
+* Open: Admin -> Admin menu -> Plugins -> qBoSlider -> Slides.
+* Push '_Add new slide_' button;
+* Upload background picture for your slide and save slide;
+* * You can also add slide HTML content in '_Description_' field. It's not required option;
+* Congratulations! You already create your first slide!🎉😉
+
+Previously we just create slide and after clearing cache we can see it on home page. In multi-widget zone slider we can select which widget zone will displays our slide. And we are we going to next step 😊.
+
+## Widget zone
+As we know, the widget zone represents a slider. Each [slider has some common properties and slide collection](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). So lets watch them and create a new slider for our store 😉.
+
+* Open: Admin -> Admin menu -> Plugins -> qBoSlider -> Widget zones;
+* Push '_Add widget zone_' button;
+* Write widget zone name. This property is using just for widget zone searching. That's why you we can write anything that will help us to find widget zone faster;
+* Write widget zone system name, for example '_home_page_bottom_'. We add autocomplete to help our users write standard nopCommerce widget zone names;
+* Put other widget zone properties and push button '_Save and continue edit_';
+* Great! Now you're create a new slider for widget zone🎉👍;
+* Now add our new slides, which we add previously, to our widget zone slides collection;
+* Param-pam-pam-pam 🎉😁.  You're awesome! Now you've new slider with your own slides.
+
+## Few additional moments:
+* qBoSlider supports so much widget zones and slides as you can create;
+* One slide can be add to any widget zones. We can add slide to all store widget zones if it's really needed;
+* We can create two or more widget zones with same system names. nopCommerce will display slider for first created widget zone;
 
