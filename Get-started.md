@@ -6,7 +6,7 @@ As you can see we change slider configuration page. At now slider configuration 
 ## Menu
 The plugin menu contains three points:
 * **Widget zones**. Here you can create new or update already existing sliders in your store. Each slider is linked to one special widget zone. By default plugin has one slider on home page;
-* **Slides**. Here you can create or update slides for your store. Each slide can be linked to any sliders any times. 
+* **Slides**. Here you can create or update [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) for your store. Each [slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) can be linked to any sliders any times. 
 * **Configuration**. Here you can configure plugin.
 
 ## Slide
@@ -15,12 +15,12 @@ First of all we need to create some slides for our store, before publish them in
 * Push '_Add new slide_' button;
 * Upload background picture for your slide and save slide;
 * * You can also add slide HTML content in '_Description_' field. It's not required option;
-* Congratulations! You already create your first slide!🎉😉
+* Congratulations! You already create your first [slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)!🎉😉
 
 Previously we just create slide and after clearing cache we can see it on home page. In multi-widget zone slider we can select which widget zone will displays our slide. And we are we going to next step 😊.
 
 ## Widget zone
-As we know, the widget zone represents a slider. Each [slider has some common properties and slide collection](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). So lets watch them and create a new slider for our store 😉.
+As we know, the widget zone represents a [slider](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). Each [slider has some common properties and slide collection](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). So lets create a new slider for our store 😉.
 
 * Open: Admin -> Admin menu -> Plugins -> qBoSlider -> Widget zones;
 * Push '_Add widget zone_' button;
@@ -29,7 +29,7 @@ As we know, the widget zone represents a slider. Each [slider has some common pr
 * Put other widget zone properties and push button '_Save and continue edit_';
 * Great! Now you're create a new slider for widget zone🎉👍;
 * Now add our new slides, which we add previously, to our widget zone slides collection;
-* Param-pam-pam-pam 🎉😁.  Kudos! Now you've new slider with your own slides. Clear nopCommerce cache and go to page where widget zone locate (for example: '_home_page_bottom_' slider locates at bottom side of site home page);
+* Param-pam-pam-pam 🎉😁.  Kudos! Now you've new [slider](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone) with your own [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide). Clear nopCommerce cache and go to page where widget zone locate (for example: '_home_page_bottom_' slider locates at bottom side of site home page);
 
 ## Few additional moments:
 * qBoSlider supports so much widget zones and slides as you can create;
