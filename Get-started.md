@@ -5,12 +5,12 @@ As you can see we change slider configuration page. At now slider configuration 
 
 ## Menu
 The plugin menu contains three points:
-* **Widget zones**. Here you can create new or update already existing sliders in your store. Each slider is linked to one special widget zone. By default plugin has one slider on home page;
-* **Slides**. Here you can create or update [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) for your store. Each [slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) can be linked to any sliders any times. 
+* **[Widget zones](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone)**. Here you can create new or update already existing sliders in your store. Each slider is linked to one special [widget zone](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). By default plugin has one [slider](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone) on home page;
+* **[Slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)**. Here you can create or update [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) for your store. Each [slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) can be linked to any sliders any times. 
 * **Configuration**. Here you can configure plugin.
 
 ## Slide
-First of all we need to create some slides for our store, before publish them in slider. We can do this by next way:
+First of all we need to create some slides for our store, before publish them in [slider](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). We can do this by next way:
 * Open: Admin -> Admin menu -> Plugins -> qBoSlider -> Slides.
 * Push '_Add new slide_' button;
 * Upload background picture for your slide and save slide;
