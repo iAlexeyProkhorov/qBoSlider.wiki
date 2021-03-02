@@ -6,7 +6,7 @@ As you can see we change slider configuration page. At now slider configuration 
 ## Menu
 The plugin menu contains three points:
 * **[Widget zones](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone)**. Here you can create new or update already existing sliders in your store. Each slider is linked to one special [widget zone](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone). By default plugin has one [slider](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Widget-zone) on home page;
-* **[Slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)**. Here you can create or update [slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) for your store. Each [slide](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide) can be linked to any sliders any times. 
+* **[Slides](https://github.com/iAlexeyProkhorov/qBoSlider/wiki/Slide)**. Here you can create or update slides for your store. Each slide can be linked to any sliders any times. 
 * **Configuration**. Here you can configure plugin.
 
 ## Slide
