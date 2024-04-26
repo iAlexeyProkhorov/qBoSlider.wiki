@@ -1,5 +1,5 @@
 # Information
-Usually slide it's picture with some short text, which allow to make fast and effective promotion for some stuff.
+Usually slide it's picture with some short text, which allows make fast and effective promotion for some stuff.
 
 ## Properties
 Each slide has next properties:
